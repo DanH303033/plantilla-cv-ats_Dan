@@ -11,7 +11,11 @@
 \usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
-\usepackage[english]{babel}
+% Codificación de entrada/salida: acentos correctos y texto copiable (ATS)
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+% Español como idioma principal (guionado y tipografía en español)
+\usepackage[english, spanish]{babel}
 \usepackage{tabularx}
 % Íconos de redes sociales (GitHub, LinkedIn, etc.)
 \usepackage{fontawesome5}
@@ -47,6 +51,8 @@
 % \titlerule = línea horizontal debajo del título
 
 \titleformat{\section}{ \large\bfseries\scshape\raggedright }{}{0pt}{}[\titlerule]
+% Espacio antes y después del título de sección (compacto, para caber en una página)
+\titlespacing*{\section}{0pt}{6pt}{3pt}
 
 % Asegura que el PDF resultante sea "machine readable" (ATS-friendly)
 \pdfgentounicode=1
@@ -68,11 +74,11 @@
 \newcommand{\cvSubtitulo}[4]{
 \vspace{-2pt}
 \item
-\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\begin{tabular*}{\linewidth}[t]{@{}l@{\extracolsep{\fill}}r@{}}
   \textbf{#1} & #2          \\
   \textit{#3} & \textit{#4} \\
 \end{tabular*}
-\vspace{-7pt}
+\vspace{-4pt}
 }
 
 % Redefine el símbolo de las listas de segundo nivel (sub-bullets)
@@ -81,7 +87,8 @@
 
 % Comando para iniciar una lista de subsecciones
 % Ajusta el margen izquierdo y elimina las etiquetas por defecto
-\newcommand{\ListaSubtitulo}{ \begin{itemize}[leftmargin=0.1in, label={}] }
+% itemsep/topsep en 0 dejan las líneas juntas, como en un CV de una página
+\newcommand{\ListaSubtitulo}{ \begin{itemize}[leftmargin=0.1in, label={}, itemsep=0pt, parsep=0pt, topsep=0pt, partopsep=0pt] }
 
 % Comando para cerrar la lista de subsecciones
 \newcommand{\ListaSubtituloFin}{ \end{itemize} }
