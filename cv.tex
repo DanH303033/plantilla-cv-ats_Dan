@@ -1,165 +1,127 @@
 % Plantilla profesional de CV de una página optimizada para
-% sistemas de seguimiento de candidatos (ATS-friendly). La
-% es que asi como edites este archivo para mandar en digital,
-% puedas imprimirlo en tus entrevistas presenciales. 
-% 
+% sistemas de seguimiento de candidatos (ATS-friendly). La idea
+% es que así como edites este archivo para mandar en digital,
+% puedas imprimirlo en tus entrevistas presenciales.
+%
 % Instrucciones:
-% - Reemplaza todos los valores de ejemplo con tu información (nombres de usuario, nombres, etc.)
+% - Reemplaza todos los valores con tu información (nombres de usuario, nombres, etc.)
 % - Comenta las secciones que no desees incluir (Proyectos, etc.)
-% - Si lo necesitas, modifica config.text para ajustar según tus necesidades.
+% - Si lo necesitas, modifica config.tex para ajustar según tus necesidades.
 
 \documentclass[a4paper, 10pt]{article}
 \input{config.tex}
 
+% Metadatos del PDF: los ATS y los buscadores los leen.
+% Ajusta el asunto y las palabras clave a cada vacante.
+\hypersetup{
+  pdftitle    = {Daniel Alcántara Andrade - CV},
+  pdfauthor   = {Daniel Alcántara Andrade},
+  pdfsubject  = {Servicio Social SS-2026-7/1-2174 - Banco de México, DGTI},
+  pdfkeywords = {Tecnologías de la Información, servicio social, Java, SQL, PostgreSQL, Linux, Docker, inventarios de activos de información, análisis de información, soporte técnico, UNAM}
+}
+
 \begin{document}
   %==================================================================
   % Encabezado
-  % - Aqui incluyes tu información de contacto.
-  % - Reemplaza los valores con tu información personal
-  % - Sigue los formatos para saber que debes llenar.
+  % - Nombre, una línea de perfil y tu información de contacto.
 
   \begin{center}
-    % Nombre completo en grande y negrita. No uses pseudónimos.
-    \textbf{\LARGE Tu Nombre Completo} \\
-    \vspace{3mm}
+    \textbf{\LARGE Daniel Alcántara Andrade} \\
+    \vspace{1mm}
+    {\large Estudiante de Ciencias de la Computación — UNAM, Facultad de Ciencias} \\
+    \vspace{1mm}
 
-    % Información de contacto con íconos
-    \small \faPhone \hspace{1mm} 5544778833 $|$ \hspace{1mm} \faEnvelope \hspace{1mm}
-    \href{mailto:correo@mail.com}{correo@mail.com} $|$ \hspace{1mm} \faLinkedin \hspace{1mm}
-    \href{https://www.linkedin.com/in/username/}{https://www.linkedin.com/in/username/}
-    $|$ \hspace{1mm} \faGithub \hspace{1mm} \href{https://github.com/username}{https://github.com/username}\\
-    % Si tienes portafolio y/o sitio web personal, añadelo aquí
-    $|$ \hspace{1mm} \faGlobe \hspace{1mm} \href{https://tuportafolio.com}{tuportafolio.com}
+    \small \faPhone \hspace{1mm} 55 1160 3643 $|$ \hspace{1mm}
+    \faEnvelope \hspace{1mm} \href{mailto:DanielAlcantara@ciencias.unam.mx}{DanielAlcantara@ciencias.unam.mx} $|$ \hspace{1mm}
+    \faMapMarker \hspace{1mm} Ciudad de México \\
+    \faLinkedin \hspace{1mm} \href{https://www.linkedin.com/in/danh303033}{linkedin.com/in/danh303033} $|$ \hspace{1mm}
+    \faGithub \hspace{1mm} \href{https://github.com/DanH303033}{github.com/DanH303033} $|$ \hspace{1mm}
+    \faEnvelope \hspace{1mm} \href{mailto:danh0303033@gmail.com}{danh0303033@gmail.com}
   \end{center}
-
-  %==================================================================
-  % Resumen Profesional
-  % - Un párrafo breve (3-4 líneas) que resuma tu perfil profesional
-  % - Incluye: título profesional, años de experiencia, habilidades clave, objetivos
-  % etc.
-
-  \section{Resumen Profesional}
-  Escribe aquí tu resumen profesional. Ejemplo: "Ingeniero de Software con 3+
-  años de experiencia en desarrollo full-stack. Especializado en Python,
-  JavaScript y arquitecturas cloud. Apasionado por crear soluciones escalables y liderar
-  equipos ágiles. Busco contribuir en proyectos innovadores de tecnología."
-
-  %==================================================================
-  % Habilidades Blandas y Técnicas
-  % - Organiza tus habilidades en categorías usando múltiples columnas.
-  % - Donde sientas que debe cortarse la linea, ocupar // es suficiente.
-
-  \section{Habilidades}
-  \ListaSubtitulo
-  \begin{multicols}{2}
-    {
-    % Columna 1: Habilidades técnicas
-    \cvItem{\textbf{Lenguajes de Programación}: Ej: Python, Java, JavaScript, C++} \cvItem{\textbf{Frameworks \& Librerías}: Ej: React, Django, Spring Boot, Node.js} \cvItem{\textbf{Bases de Datos}: Ej: MySQL, PostgreSQL, MongoDB, Redis} \cvItem{\textbf{Herramientas \& DevOps}: Ej: Git, Docker, Kubernetes, AWS} }
-    {
-    % Columna 2: Idiomas y habilidades blandas
-    \cvItem{\textbf{Idiomas}: Ej: Español (Nativo), Inglés (Avanzado - C1), Francés (Intermedio - B2)} \cvItem{\textbf{Habilidades Blandas}: Ej: Liderazgo de equipos, Comunicación técnica, Resolución de problemas, Metodologías Ágiles (Scrum), Gestión del tiempo} }
-  \end{multicols}
-  \ListaSubtituloFin
-
-  %==================================================================
-  % Educación
-  % - Lista tus títulos académicos en orden cronológico inverso (los que tengan
-  % más peso primero, como un doctorado o una licenciatura).
-  % - Si aún estå en curso, puedes poner una fecha aproximada de término.
-
-  \section{Educación}
-  \ListaSubtitulo
-
-  \cvSubtitulo {Universidad ABC}{Ciudad, País} {Licenciatura en ABCDEFG}{Mes 20XX - Mes 20XX}
-  % Opcional: Agrega logros académicos, promedio (si es alto), honores, etc.
-  % \ListaSubtitulo
-  %     \cvItem{\textbullet\ Promedio: 9.5/10.0}
-  %     \cvItem{\textbullet\ Mención honorífica}
-  % \ListaSubtituloFin
-
-  % Agrega más títulos si los tienes (maestría, doctorado, etc.)
-
-  \ListaSubtituloFin
+  \vspace{-2mm}
 
   %=================================================================
-  % Proyectos (OpcionaL)
-  % - Usa esta sección si quieres incluir proyectos personales o académicos
-  % - Útil para estudiantes o personas con poca experiencia laboral
+  % Proyectos
 
-  \section{Proyectos Destacados}
+  \section{Proyectos}
   \ListaSubtitulo
 
   \cvSubtitulo
-  {Nombre del Proyecto $|$ \faGithub \href{https://github.com/username/repo}{ Repositorio en GitHub}}
-  {Mes 20XX} {Descripción en una linea del Proyecto}{Lista de tecnologías usadas.}
-  \ListaSubtitulo \cvItem{\textbullet\ Describe qué hace el proyecto y su impacto.}
-  \cvItem{\textbullet\ Tecnologías o metodologías destacadas que usaste.} \cvItem{\textbullet\ Resultados o métricas si las hay.}
+  {Identificación y explotación de vulnerabilidades en mecanismos de protección}{2025}
+  {\textbf{Criptografía y Seguridad} — asignatura, Facultad de Ciencias UNAM}{Python · C · OpenSSL · MariaDB · Linux}
+  \ListaSubtitulo
+  \cvItem{\textbullet\ Recuperé la llave privada de un par RSA factorizando su módulo, descifré mensajes sin conocer la llave mediante un ataque de oráculo de relleno sobre AES-CBC, generé colisiones de SHA-1 y MD5 —la razón por la que esos algoritmos ya no garantizan que un archivo no fue alterado—, implementé AES completo desde el estándar \textsc{fips} 197 y cifré una base de datos de expedientes derivando la llave con PBKDF2 y scrypt para proteger información sensible en reposo.}
+  \ListaSubtituloFin
+
+  \cvSubtitulo
+  {Desarrollo de una aplicación web de autoservicio — Scrum Master}{2025}
+  {\textbf{Anuario Escolar} — Ingeniería de Software, FC UNAM}{Python · Django · PostgreSQL}
+  \ListaSubtitulo
+  \cvItem{\textbullet\ Coordiné a un equipo de cinco personas —tablero Kanban, reuniones de seguimiento y 21 requerimientos funcionales documentados como historias de usuario— en el desarrollo de una aplicación sobre PostgreSQL en la que el propio usuario se da de alta, se incorpora a un grupo mediante código y administra su perfil y sus publicaciones sin intervención de un operador; dejé registrados en la entrega los defectos que quedaron abiertos, con su causa y su efecto, en lugar de presentarla como terminada.}
+  \ListaSubtituloFin
+
+  \cvSubtitulo
+  {Inventario de activos en base de datos — Líder de equipo}{2024}
+  {\textbf{Sistema de gestión hotelera} — Fundamentos de Bases de Datos, FC UNAM}{PostgreSQL · Modelado entidad-relación}
+  \ListaSubtitulo
+  \cvItem{\textbullet\ Lideré a un equipo de cinco personas en el diseño y la construcción del registro de activos de un hotel —habitaciones, salones, personal, servicios y reservaciones—: modelo entidad-relación, esquema normalizado de 29 tablas con cerca de 1,800 líneas de definición y cuatro disparadores que hacen cumplir las reglas de negocio desde la propia base de datos, de modo que ningún programa pueda dejar el inventario en un estado inválido.}
   \ListaSubtituloFin
 
   \ListaSubtituloFin
 
   %=================================================================
   % Experiencia Laboral
-  % - Lista tu experiencia laboral en orden cronológico inverso (más reciente primero)
-  % - Para cada puesto, incluye 2-4 logros cuantificables
+  % - Orden cronológico inverso (más reciente primero)
 
-  \section{Experiencia Profesional}
+  \section{Experiencia Laboral}
   \ListaSubtitulo
 
-  % Primer trabajo (más reciente)
-  \cvSubtitulo {Nombre del Puesto}{Mes 20XX - Presente} {Empresa ABC}{Ciudad, País}
-  \ListaSubtitulo \cvItem{\textbullet\ Describe un logro importante con métricas. Ej: "Desarrollé una API REST que redujo el tiempo de respuesta en un 40\%, mejorando la experiencia de 10,000+ usuarios"}
-  \cvItem{\textbullet\ Otro logro. Ej: "Lideré un equipo de 5 desarrolladores en la implementación de una arquitectura de microservicios, resultando en una reducción del 30\% en costos de infraestructura"}
-  \cvItem{\textbullet\ Otro logro o responsabilidad relevante} \ListaSubtituloFin
-
-  % Puedes agregar más trabajos copiando el formato anterior
+  \cvSubtitulo {Ejecutivo de ventas directas}{06/2026 - 08/2026} {Royal Prestige}{Ciudad de México}
+  \ListaSubtitulo
+  \cvItem{\textbullet\ Atención directa a clientes con horario presencial fijo, explicando características de producto y resolviendo objeciones hasta el cierre.}
+  \cvItem{\textbullet\ Trabajo coordinado con el equipo para cumplir objetivos comunes; la experiencia me dio práctica en explicar en términos sencillos algo técnico a quien no lo es, que es lo que aplico al documentar mi trabajo.}
+  \ListaSubtituloFin
 
   \ListaSubtituloFin
 
   %==================================================================
-  % Actividades Extracurriculares (Opcional)
-  % - Incluye voluntariado, liderazgo estudiantil, comunidades tech, etc.
+  % Formación Académica
 
-  \section{Actividades Extracurriculares}
+  \section{Formación Académica}
   \ListaSubtitulo
 
-  \cvSubtitulo {Puesto}{Mayo 2024 - Enero 2026} {Comunidad Tech ABC}{Ciudad, País}
-  \ListaSubtitulo \cvItem{\textbullet\ Describe tu rol y contribuciones} \cvItem{\textbullet\ Logros o impacto medible si es posible}
+  \cvSubtitulo {Universidad Nacional Autónoma de México — Facultad de Ciencias}{08/2021 - 05/2026} {Licenciatura en Ciencias de la Computación}{Ciudad de México}
+  \ListaSubtitulo
+  \cvItem{\textbullet\ Asignaturas relacionadas con el programa: \textit{Criptografía y Seguridad}, Sistemas Operativos, Bases de Datos, Ingeniería de Software, Estructuras de Datos, Lingüística Computacional.}
+  \cvItem{\textbullet\ \textbf{Promedio: 9.27} $|$ \textbf{Avance de créditos: 100 \%}}
   \ListaSubtituloFin
-
-  % Puedes agregar más actividades
 
   \ListaSubtituloFin
 
   %==================================================================
-  % Certificaciones / Credenciales.
-  % - Lista certificaciones profesionales relevantes con enlaces que lleven a la
-  % misma.
-  % - También añade las "badges" que tengas por completar algun curso.
+  % Conocimientos Técnicos
 
-  \section{Certificaciones \& Credenciales}
+  \section{Conocimientos Técnicos}
   \ListaSubtitulo
-  \begin{multicols}{2}
-    { \cvItem{\textbf{Certificación en XYZ} \href{example.com}{$|$ Ver Credencial}} { \cvItem{\textbf{Completitud de Curso} $|$ ID: 000000}}
-    % Agrega más certificaciones según necesites
-    }
-  \end{multicols}
+  \cvItem{\textbf{Sistemas operativos y soporte}: Linux (uso diario), Bash, Docker y Docker Compose}
+  \cvItem{\textbf{Datos}: SQL, PostgreSQL, diseño de esquemas normalizados e índices, depuración de datos}
+  \cvItem{\textbf{Desarrollo}: Java 21, Spring Boot, Python, APIs REST, OpenAPI/Swagger, Git y GitHub, Maven}
+  \cvItem{\textbf{Seguridad de la información}: criptografía aplicada (AES, RSA, funciones hash, modos de operación y derivación de llaves), OpenSSL, análisis de debilidades en implementaciones de cifrado}
+  \cvItem{\textbf{Verificación}: pruebas automatizadas de integración (JUnit 5, Testcontainers) y pruebas basadas en propiedades (jqwik)}
+  \cvItem{\textbf{Metodologías}: Scrum, documentación escrita de decisiones de diseño}
+  \cvItem{\textbf{Idiomas}: español (nativo), inglés (B1 — intermedio)}
+  \cvItem{\textbf{Formación complementaria en curso}: \textbf{Certificado en Ciberseguridad de Google} — \textit{Fundamentos de la Ciberseguridad} (Coursera); Escuela de Desarrollo Backend con Java (Platzi)}
+  \ListaSubtituloFin
+
+  %==================================================================
+  % Competencias
+
+  \section{Competencias}
+  \ListaSubtitulo
+  \cvItem{\textbf{Integridad}: entregué el proyecto de Ingeniería de Software con sus defectos abiertos documentados —causa y efecto sobre el usuario— en lugar de presentarlo como terminado; el mismo criterio apliqué al descartar un conjunto de datos que no coincidía con su fuente oficial, aunque obligara a rehacer el trabajo.}
+  \cvItem{\textbf{Comunicación}: documentación escrita de las decisiones de diseño de cada proyecto; experiencia previa explicando producto a clientes sin formación técnica.}
+  \cvItem{\textbf{Trabajo en equipo}: dos proyectos académicos entregados en equipos de cinco personas, con reparto de tareas y trabajo colaborativo sobre control de versiones; trabajo por objetivos comunes en piso de ventas.}
+  \cvItem{\textbf{Liderazgo}: Scrum Master del proyecto de Ingeniería de Software y líder del equipo de Bases de Datos, en ambos casos con la responsabilidad de repartir el trabajo y llevar al equipo hasta la entrega.}
+  \cvItem{\textbf{Planeación y organización}: organización del trabajo por iteraciones en tablero Kanban con un equipo de cinco personas, compaginando el proyecto con la carga académica del semestre.}
   \ListaSubtituloFin
 \end{document}
-
-%==================================================================
-% Notas y Tips Finales.
-%
-% - Mantén tu CV en 1-2 páginas máximo
-% - Usa verbos fuertes al inicio de cada bullet point:
-%   Desarrollé, Implementé, Lideré, Optimicé, Diseñé, Automaticé...
-% - Siempre que sea posible, incluye números:
-%    - "Mejoré el rendimiento en un 40%"
-%    - "Gestioné un equipo de 5 personas"
-%    - "Reduje costos en $10,000 anuales"
-% - Ajusta tu CV para cada solicitud de trabajo, no uses el mismo para todo.       
-%   De ésta manera destacas las habilidades y experiencias más relevantes para el  %   puesto.
-% - Usa palabras clave del anuncio de trabajo para que tu CV pase los sistemas
-%   automatizados de selección.
-% - Verifica ortografía y gramática. Un error puede descalificarte
-% - Mantén un formato consistente (fechas, mayúsculas, puntos)
